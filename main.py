@@ -25,6 +25,7 @@ def main() -> None:
     assert len(LINE.split()) == 22
     # Premise tokens the judge's first criterion requires.
     assert "finale" in LINE
+    assert "safe word" in LINE
     assert "214 nights" in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
